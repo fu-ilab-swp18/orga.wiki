@@ -6,6 +6,7 @@ You develop an IoT network and applications which allow you to monitor plants. T
 * Dorian
 * Marian
 * Jannis
+* Lukas
 * \<your name\>
 
 ## Smart Home
@@ -13,6 +14,7 @@ You develop an IoT network and applications which allow you to control your home
 
 **Interested:**
 * Daniel
+* Lukas
 * \<your name\>
 
 ## Smart PDP11
