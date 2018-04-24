@@ -12,6 +12,7 @@ You develop an IoT network and applications which allow you to monitor plants. T
 You develop an IoT network and applications which allow you to control your home. This network consists of sensors (e.g., temperatur) and actuators (e.g., small engine) that communicate via single- and multi-hop with a border gateway, which is connected to the Internet. Application development includes apps running on the IoT devices as well as a web interface or an app for smartphones.
 
 **Interested:**
+* Daniel
 * \<your name\>
 
 ## Smart PDP11
