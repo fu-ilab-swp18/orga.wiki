@@ -12,9 +12,10 @@ You develop an IoT network and applications which allow you to control your home
 * \<your name\>
 
 ## Smart PDP11
-You make the PDP11 in the hallway of the CS building smart. This means that you use existing hardware of the PDP11 (e.g., buttons) and link them to an IoT device. IoT devices are interconnected. On top of that you develop applications that allow interaction with users, for example a calculator, tic tac toe, \<your thoughts\>.
+You make the PDP11 in the hallway of the CS building smart. This means that you use existing hardware of the PDP11 (e.g., buttons) and link them to an IoT device. IoT devices are interconnected. On top of that you develop applications that allow interaction with users, for example a calculator, tic tac toe, Coop Version of Space invaders, \<your thoughts\>.
 
 **Interested:**
+* Max
 * \<your name\>
 
 ## Malicious Internet Routes and Assessment of Vantage Points
@@ -24,6 +25,7 @@ Furthermore, you extend BGPstream to better assess the quality of BGP vantage po
 
 **Interested:**
 * Albrecht
+* Max
 * \<your name\>
 
 
