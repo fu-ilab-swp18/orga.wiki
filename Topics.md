@@ -30,6 +30,7 @@ You write a framework that visualizes the amount of BGP routes currently visible
 **Interested:**
 * Albrecht
 * Max
+* Daniel
 * <your name>
 
 ## \<Your topic\>
