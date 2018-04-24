@@ -24,4 +24,11 @@ You make the PDP11 in the hallway of the CS building smart. This means that you 
 * \<your name\>
 
 ## Malicious Internet Routes and Assessment of Vantage Points
-You write a framework that visualizes the amount of BGP routes 
+You write a framework that visualizes the amount of BGP routes currently visible in the Internet from multiple vantage points. The monitoring application should distinguish between valid and invalid routes based on RPKI route origin validation. Route visualization will run on a Raspberry PI that is connected to a display at the PDP11 -- you should use ASCII art to comply the traditional setting of the PDP11 ;). Furthermore, you extend BGPstream to better assess the quality of BGP vantage points.
+
+**Interested:**
+* Albrecht
+* Max
+* <your name>
+
+## <Your topic>
