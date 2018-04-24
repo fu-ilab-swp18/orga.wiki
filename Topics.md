@@ -4,6 +4,8 @@ You develop an IoT network and applications which allow you to monitor plants. T
 
 **Interested:**
 * Dorian
+* Marian
+* Jannis
 * \<your name\>
 
 ## Smart Home
@@ -17,6 +19,8 @@ You make the PDP11 in the hallway of the CS building smart. This means that you 
 
 **Interested:**
 * Max
+* Marian
+* Jannis
 * \<your name\>
 
 ## Malicious Internet Routes and Assessment of Vantage Points
