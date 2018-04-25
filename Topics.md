@@ -17,6 +17,7 @@ You develop an IoT network and applications which allow you to control your home
 * Lukas
 * Arndt
 * Hendrik
+* Leonie
 * \<your name\>
 
 ## Smart PDP11
