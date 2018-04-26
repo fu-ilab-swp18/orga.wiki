@@ -39,7 +39,6 @@ If time and interest permit you might also want to think about bringing RPKI pre
 **Interested:**
 * Albrecht
 * Max
-* Daniel
 * <your name>
 
 ## \<Your topic\>
