@@ -9,6 +9,7 @@ You develop an IoT network and applications which allow you to monitor plants. T
 * Lukas
 * Albert 
 * Massimo
+* Lars
 * \<your name\>
 
 **Groups:**
