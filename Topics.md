@@ -42,10 +42,9 @@ You write a framework that visualizes the amount of BGP routes currently visible
 
 If time and interest permit you might also want to think about bringing RPKI prefix origin validation to the browser. This would include updating an existing plugin for Firefox (https://addons.mozilla.org/de/firefox/addon/rpki-validator/) to most recent Firefox framework and extending the backend to reflect the (IP) location of the user.
 
-**Interested:**
+**Group:**
 * Albrecht
 * Max
-* \<your name\>
 
 ## ~Smart PDP11~
 ~You make the PDP11 in the hallway of the CS building smart. This means that you use existing hardware of the PDP11 (e.g., buttons) and link them to an IoT device. IoT devices are interconnected. On top of that you develop applications that allow interaction with users, for example a calculator, tic tac toe, Coop Version of Space invaders, \<your thoughts\>.~
