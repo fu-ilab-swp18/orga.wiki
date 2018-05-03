@@ -9,10 +9,12 @@ You develop an IoT network and applications which allow you to monitor plants. T
 * Lukas
 * Albert 
 * Massimo
+* Manar
 * \<your name\>
 
 **Groups:**
 * Group 1
+  * Manar
   * \<your name\>
 * Group 2
   * \<your name\>
@@ -30,7 +32,6 @@ You develop an IoT network and applications which allow you to control your home
 * Lars
 * ~Lukas~
 * ~Albert~
-* Manar
 * \<your name\>
 
 **Groups:**
@@ -38,7 +39,6 @@ You develop an IoT network and applications which allow you to control your home
   * Ana
   * Zurab
 * Group 2
-  * Manar
   * \<your name\>
 
 ## Malicious Internet Routes and Assessment of Vantage Points
