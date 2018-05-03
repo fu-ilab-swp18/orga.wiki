@@ -38,6 +38,7 @@ You develop an IoT network and applications which allow you to control your home
 * Group 1
   * Ana
   * Zurab
+  * Daniel
 * Group 2
   * \<your name\>
 
