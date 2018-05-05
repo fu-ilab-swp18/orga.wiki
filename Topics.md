@@ -17,6 +17,9 @@ You develop an IoT network and applications which allow you to monitor plants. T
   * Manar
   * \<your name\>
 * Group 2
+  * Massimo
+  * Lukas
+  * Dorian
   * \<your name\>
 
 ## Smart Home
