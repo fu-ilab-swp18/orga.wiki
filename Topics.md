@@ -15,7 +15,10 @@ You develop an IoT network and applications which allow you to monitor plants. T
 **Groups:**
 * Group 1
   * Manar
-  * \<your name\>
+  * Marian
+  * Albert
+  * Jannes
+
 * Group 2
   * Massimo
   * Lukas
