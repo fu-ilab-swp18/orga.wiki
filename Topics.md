@@ -43,7 +43,9 @@ You develop an IoT network and applications which allow you to control your home
   * Zurab
   * Daniel
 * Group 2
-  * \<your name\>
+  * Arndt
+  * Leonie
+  * Hendrik
 
 ## Malicious Internet Routes and Assessment of Vantage Points
 You write a framework that visualizes the amount of BGP routes currently visible in the Internet from multiple vantage points. The monitoring application should distinguish between valid and invalid routes based on RPKI route origin validation. Route visualization will run on a Raspberry PI that is connected to a display at the PDP11 -- you should use ASCII art to comply the traditional setting of the PDP11 ;). Furthermore, you extend BGPstream to better assess the quality of BGP vantage points.
